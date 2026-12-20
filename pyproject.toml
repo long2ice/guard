@@ -1,5 +1,6 @@
 [tool.poetry]
 authors = ["long2ice <long2ice@gmail.com>"]
+license = "LicenseRef-MITNC-1.0"
 description = "A light alternative for Sentry"
 name = "guard"
 version = "0.1.0"
